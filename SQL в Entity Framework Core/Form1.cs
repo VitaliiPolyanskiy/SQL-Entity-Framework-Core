@@ -259,7 +259,7 @@ namespace SQL_в_Entity_Framework_Core
         }
 
         /*
-              Відобразити видавництво, яке має найбільшу кількість сторінок.
+              Відобразити жанр, який має найбільшу кількість сторінок.
 
                create view sum_of_pages (pages, genre) as
                SELECT sum(pages), genre 
@@ -277,7 +277,7 @@ namespace SQL_в_Entity_Framework_Core
 
                declare @genre varchar(50), @sum int
                execute MaxPages @genre output, @sum output
-               select 'Видавництво:',@genre,'Сума:',@sum
+               select 'Жанр:',@genre,'Сума:',@sum
          */
 
         private void MaxPages(object sender, EventArgs e)
