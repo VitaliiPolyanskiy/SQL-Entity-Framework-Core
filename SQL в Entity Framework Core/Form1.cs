@@ -300,7 +300,7 @@ namespace SQL_в_Entity_Framework_Core
                         Direction = ParameterDirection.Output
                     };
                     db.Database.ExecuteSqlRaw("MaxPages @genre out, @sum out", param, param2);
-                    MessageBox.Show("Видавництво: " + param.Value.ToString() + "  Сума: " + param2.Value.ToString());
+                    MessageBox.Show("Жанр: " + param.Value.ToString() + "  Сума: " + param2.Value.ToString());
                 }
             }
             catch (Exception ex)
