@@ -123,7 +123,6 @@ namespace SQL_в_Entity_Framework_Core
             )
               returns @returntable table
               (
-                BookId int,
                 Title nvarchar(150),
 	            Author nvarchar (100),
                 PublishYear smallint,
